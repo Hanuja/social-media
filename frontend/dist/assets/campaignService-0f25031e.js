@@ -1,0 +1,1 @@
+import{aL as p}from"./index-afd6564f.js";const t={list:a=>p.get("/api/campaigns",{params:a}),create:a=>p.post("/api/campaigns",a),update:(a,e)=>p.post("/api/campaigns/update",{id:a,...e}),remove:a=>p.post("/api/campaigns/delete",{id:a})};export{t as c};

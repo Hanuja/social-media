@@ -1,0 +1,1 @@
+import{aL as o}from"./index-afd6564f.js";import{d as t}from"./dashboardService-e75e4040.js";const a={detectedPosts:e=>t.recentPosts(e),keywords:e=>o.get("/api/keywords",{params:e}),createKeyword:e=>o.post("/api/keywords",e),updateKeyword:(e,r)=>o.post("/api/keywords/update",{id:e,...r}),deleteKeyword:e=>o.post("/api/keywords/delete",{id:e})};export{a as m};

@@ -1,0 +1,1 @@
+import{j as e,aK as s}from"./index-afd6564f.js";import{EngagementQueue as t}from"./Comments-8dc49e83.js";import"./info-a874ff0c.js";function m(){return e.jsx(t,{kind:"messages",title:"Message Inbox",subtitle:"Read and resolve imported direct messages.",itemLabel:"messages",icon:s})}export{m as default};

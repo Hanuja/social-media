@@ -1,0 +1,1 @@
+import{aL as e}from"./index-afd6564f.js";const p={get:()=>e.get("/api/settings"),update:t=>e.patch("/api/settings",t),activity:async t=>{const a=await e.get("/api/activities/recent",{params:t});return{...a,data:{...a.data,items:a.data.items.map(i=>({...i,details:i.description}))}}}};export{p as s};
